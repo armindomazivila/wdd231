@@ -3,7 +3,7 @@
         "name": "Maputo Railway Station",
         "address": "Praça dos Trabalhadores, Maputo",
         "description": "Discover one of Africa's most beautiful railway stations, famous for its historic architecture and impressive green dome.",
-        "image": "images/business-1.webp",
+        "image": "images/trabalhadores.webp",
         "alt": "Historic Maputo Railway Station",
         "link": "https://www.google.com/maps/search/?api=1&query=Maputo+Railway+Station"
     },
@@ -11,7 +11,7 @@
         "name": "Maputo Central Market",
         "address": "Avenida 25 de Setembro, Maputo",
         "description": "Experience the vibrant atmosphere of Maputo's central market, where visitors can discover fresh produce, seafood, local crafts, and traditional products.",
-        "image": "images/business-2.webp",
+        "image": "images/mercado-central.webp",
         "alt": "Maputo Central Market",
         "link": "https://www.google.com/maps/search/?api=1&query=Mercado+Central+Maputo"
     },
@@ -19,7 +19,7 @@
         "name": "Maputo Cathedral",
         "address": "Praça da Independência, Maputo",
         "description": "Visit the Cathedral of Our Lady of the Immaculate Conception, an important religious and architectural landmark in the city.",
-        "image": "images/business-3.webp",
+        "image": "images/catedral.webp",
         "alt": "Maputo Cathedral",
         "link": "https://www.google.com/maps/search/?api=1&query=Maputo+Cathedral"
     },
@@ -27,7 +27,7 @@
         "name": "Maputo Fortress",
         "address": "Praça 25 de Junho, Maputo",
         "description": "Explore the historic Fortaleza de Maputo and learn about the city's colonial history and cultural heritage.",
-        "image": "images/business-4.webp",
+        "image": "images/fortaleza.webp",
         "alt": "Maputo Fortress",
         "link": "https://www.google.com/maps/search/?api=1&query=Fortaleza+de+Maputo"
     },
@@ -35,7 +35,7 @@
         "name": "FEIMA Craft Market",
         "address": "Parque dos Continuadores, Maputo",
         "description": "Discover Mozambican creativity through handmade crafts, traditional artwork, sculptures, paintings, and local souvenirs.",
-        "image": "images/business-5.webp",
+        "image": "images/continuadores.webp",
         "alt": "FEIMA craft market in Maputo",
         "link": "https://www.google.com/maps/search/?api=1&query=FEIMA+Maputo"
     },
@@ -43,7 +43,7 @@
         "name": "Tunduru Botanical Gardens",
         "address": "Avenida Samora Machel, Maputo",
         "description": "Enjoy a peaceful green space in the heart of Maputo, featuring beautiful trees, tropical plants, and relaxing walking paths.",
-        "image": "images/business-6.webp",
+        "image": "images/jardim.webp",
         "alt": "Tunduru Botanical Gardens",
         "link": "https://www.google.com/maps/search/?api=1&query=Jardim+Tunduru+Maputo"
     },
@@ -59,7 +59,7 @@
         "name": "Independence Square",
         "address": "Praça da Independência, Maputo",
         "description": "Explore one of Maputo's most important public squares, featuring the statue of Samora Machel and historic buildings.",
-        "image": "images/business-8.webp",
+        "image": "images/independence.webp",
         "alt": "Independence Square in Maputo",
         "link": "https://www.google.com/maps/search/?api=1&query=Praca+da+Independencia+Maputo"
     }
