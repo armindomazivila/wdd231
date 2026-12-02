@@ -5,7 +5,7 @@ const noResults = document.querySelector("#no-results");
 let allResources = [];
 
 // fetch the resources from the JSON file
-async function fetchResources() {
+export async function fetchResources() {
     try {
         const response = await fetch("data/resources.json");
         if (!response.ok) {
@@ -22,4 +22,4 @@ async function fetchResources() {
 }
 
 // Load educational resources when the page loads
-getResources();
+fetchResources();
