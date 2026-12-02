@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Join the StudyFinder learning community and share your educational interests.">
+    <meta name="author" content="Armindo Armando Mazivila">
+    <title>Join Us | StudyFinder</title>
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script src="scripts/form.js" type="module"></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="StudyFinder logo">
+                <span>StudyFinder</span>
+            </a>
+            <button id="menu-button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navigation">
+                ☰
+            </button>
+            <nav id="navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="resources.html">Resources</a>
+                <a href="join.html" class="active" aria-current="page">Join Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-heading">
+            <h1>Join the StudyFinder Community</h1>
+            <p>Connect with learners and share your educational interests.</p>
+        </section>
+        <section class="form-container">
+            <h2>Registration Form</h2>
+            <form method="get" action="thankyou.html">
+                <label for="first-name">
+                    First Name
+                    <input type="text" id="first-name" name="first-name" title="Enter your first name."
+                        autocomplete="given-name" required>
+                </label>
+                <label for="last-name">
+                    Last Name
+                    <input type="text" id="last-name" name="last-name" title="Enter your last name."
+                        autocomplete="family-name" required>
+                </label>
+                <label for="email">
+                    Email Address
+                    <input type="email" id="email" name="email" title="Enter a valid email address."
+                        autocomplete="email" placeholder="example@email.com" required>
+                </label>
+                <label for="country">
+                    Country
+                    <input type="text" id="country" name="country" title="Enter your country."
+                        autocomplete="country-name" required>
+                </label>
+                <label for="interest">
+                    Learning Interest
+                    <select id="interest" name="interest" required>
+                        <option value="">Select your interest</option>
+                        <option value="programming">Programming</option>
+                        <option value="business">Business</option>
+                        <option value="languages">Languages</option>
+                        <option value="science">Science</option>
+                        <option value="design">Design</option>
+                    </select>
+                </label>
+                <label for="message">
+                    What would you like to learn?
+                    <textarea id="message" name="message" rows="5" title="Describe your learning goals."></textarea>
+                </label>
+                <button type="submit">Join StudyFinder</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div>
+                <h2>StudyFinder</h2>
+                <p>Making education accessible to everyone.</p>
+            </div>
+            <div>
+                <p>Contact: <a href="mailto:amazivila@byupathway.edu">amazivila@byupathway.edu</a></p>
+                <p>Worldwide Learning Community</p>
+            </div>
+            <div>
+                <p>&copy; <span id="current-year"></span> StudyFinder</p>
+                <p>Last modified: <span id="last-modified"></span></p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
