@@ -1,0 +1,47 @@
+[
+    {
+        "id": 1,
+        "title": "HTML and CSS",
+        "provider": "freeCodeCamp",
+        "category": "programming",
+        "level": "beginner",
+        "description": "Learn how to build websites using HTML and CSS.",
+        "url": "https://www.freecodecamp.org/learn/"
+    },
+    {
+        "id": 2,
+        "title": "JavaScript Algorithms and Data Structures",
+        "provider": "freeCodeCamp",
+        "category": "programming",
+        "level": "intermediate",
+        "description": "Develop programming skills through JavaScript exercises and projects.",
+        "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8/"
+    },
+    {
+        "id": 3,
+        "title": "Introduction to Computer Science",
+        "provider": "Harvard University",
+        "category": "programming",
+        "level": "beginner",
+        "description": "Explore computer science concepts and programming fundamentals.",
+        "url": "https://cs50.harvard.edu/x/"
+    },
+    {
+        "id": 4,
+        "title": "Mathematics",
+        "provider": "Khan Academy",
+        "category": "science",
+        "level": "beginner",
+        "description": "Study mathematics through lessons, exercises, and practical examples.",
+        "url": "https://www.khanacademy.org/math"
+    },
+    {
+        "id": 5,
+        "title": "Introduction to Python",
+        "provider": "Kaggle",
+        "category": "programming",
+        "level": "beginner",
+        "description": "Learn Python programming through practical exercises.",
+        "url": "https://www.kaggle.com/learn/python"
+    }
+]
