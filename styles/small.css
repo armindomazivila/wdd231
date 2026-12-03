@@ -315,3 +315,75 @@ h2 {
 .course-card h3 {
     margin-bottom: 0.75rem;
 }
+
+/* Saved Resources Section */
+.saved-section {
+    margin: 2rem auto;
+    padding: 1.5rem;
+    max-width: 1200px;
+    background-color: #f4f8fc;
+    border-radius: 12px;
+}
+
+.saved-section h2 {
+    color: #12345a;
+    margin-bottom: 0.5rem;
+}
+
+.saved-section>p {
+    color: #555;
+    margin-bottom: 1.5rem;
+}
+
+#saved-resources {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 1.2rem;
+}
+
+.saved-card {
+    background-color: #ffffff;
+    padding: 1.2rem;
+    border-radius: 10px;
+    border: 1px solid #dce5ef;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.saved-card h3 {
+    color: #12345a;
+    margin-bottom: 0.7rem;
+}
+
+.saved-card p {
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+.saved-card a {
+    display: inline-block;
+    background-color: #176b50;
+    color: white;
+    padding: 0.6rem 1rem;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.saved-card a:hover {
+    background-color: #104d39;
+}
+
+.save-resource {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.65rem 1rem;
+    background-color: #e6b83f;
+    color: #172b45;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.save-resource:hover {
+    background-color: #d5a52c;
+}
