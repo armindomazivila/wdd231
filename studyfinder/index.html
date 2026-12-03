@@ -4,112 +4,192 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <meta name="description"
-        content="StudyFinder helps students discover free online courses, tutorials, books, and educational resources.">
+        content="StudyFinder helps students discover free online courses, tutorials, books, and educational resources from around the world.">
+
     <meta name="author" content="Armindo Armando Mazivila">
-    <meta name="theme-color" content="#174EA6">
+    <meta name="theme-color" content="#16324F">
+
     <title>StudyFinder | Discover Free Learning Resources</title>
+
     <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+
+    <!-- CSS Stylesheets -->
     <link rel="stylesheet" href="styles/normalize.css">
     <link rel="stylesheet" href="styles/small.css">
     <link rel="stylesheet" href="styles/larger.css">
+
     <script src="scripts/main.js" type="module"></script>
 </head>
 
 <body>
+
+
     <header>
         <div class="header-container">
-            <a href="index.html" class="logo">
-                <img src="images/logo.svg" alt="StudyFinder logo">
+
+            <a href="index.html" class="logo" aria-label="StudyFinder home">
+                <img src="images/logo.svg" alt="" width="48" height="48">
                 <span>StudyFinder</span>
             </a>
-            <button id="menu-button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navigation">
+
+
+            <button id="menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="navigation">
                 ☰
             </button>
+
+
             <nav id="navigation" aria-label="Main navigation">
                 <a href="index.html" class="active" aria-current="page">Home</a>
                 <a href="resources.html">Resources</a>
                 <a href="join.html">Join Us</a>
             </nav>
+
         </div>
     </header>
 
+
     <main>
+
+        <!-- Hero Section -->
         <section class="hero">
             <div class="hero-content">
+
                 <h1>Discover. Learn. Grow.</h1>
+
                 <p>
                     Find free educational resources from around the world.
                     Explore courses, tutorials, books, and learning opportunities.
                 </p>
+
+                <!-- Search Form -->
                 <form id="home-search" role="search">
-                    <label for="search-input">Search educational resources</label>
-                    <input type="search" id="search-input" placeholder="What do you want to learn?">
-                    <button type="submit">Search</button>
+
+                    <label for="search-input">
+                        Search educational resources
+                    </label>
+
+                    <input type="search" id="search-input" name="search" placeholder="What do you want to learn?"
+                        aria-label="Search educational resources">
+
+                    <button type="submit">
+                        Search
+                    </button>
+
                 </form>
+
             </div>
         </section>
 
+
         <section class="categories">
+
             <h2>Explore Learning Categories</h2>
+
             <div class="category-grid">
+
                 <a href="resources.html?category=programming" class="category-card">
                     <h3>Programming</h3>
                     <p>Learn coding and software development.</p>
                 </a>
+
                 <a href="resources.html?category=business" class="category-card">
                     <h3>Business</h3>
                     <p>Develop business and entrepreneurship skills.</p>
                 </a>
+
                 <a href="resources.html?category=languages" class="category-card">
                     <h3>Languages</h3>
                     <p>Improve your communication skills.</p>
                 </a>
+
                 <a href="resources.html?category=science" class="category-card">
                     <h3>Science</h3>
                     <p>Explore science and technology.</p>
                 </a>
+
             </div>
+
         </section>
 
+
         <section class="featured-resources">
+
             <h2>Featured Learning Resources</h2>
-            <p>Explore some opportunities to start learning today.</p>
-            <div id="featured-list" class="resource-grid">
+
+            <p>
+                Explore some opportunities to start learning today.
+            </p>
+
+            <div id="featured-list" class="resource-grid" aria-live="polite" aria-busy="true">
+
                 <p>Loading featured resources...</p>
+
             </div>
+
             <a href="resources.html" class="view-all">
                 Explore All Resources
             </a>
+
         </section>
 
+        <!-- Join Banner -->
         <section class="join-banner">
+
             <h2>Share Knowledge With Others</h2>
+
             <p>
                 Join StudyFinder and help students discover valuable
                 educational opportunities.
             </p>
-            <a href="join.html" class="button">Join StudyFinder</a>
+
+            <a href="join.html" class="button">
+                Join StudyFinder
+            </a>
+
         </section>
 
     </main>
 
     <footer>
+
         <div class="footer-container">
+
             <div>
                 <h2>StudyFinder</h2>
                 <p>Making education accessible to everyone.</p>
             </div>
+
             <div>
-                <p>Contact: amazivila@byupathway.edu</p>
+                <p>
+                    Contact:
+                    <a href="mailto:amazivila@byupathway.edu">
+                        amazivila@byupathway.edu
+                    </a>
+                </p>
+
                 <p>Worldwide Learning Community</p>
             </div>
+
             <div>
-                <p>&copy; <span id="current-year"></span> StudyFinder</p>
-                <p>Last modified: <span id="last-modified"></span></p>
+                <p>
+                    &copy;
+                    <span id="current-year"></span>
+                    StudyFinder
+                </p>
+
+                <p>
+                    Last modified:
+                    <span id="last-modified"></span>
+                </p>
             </div>
+
         </div>
+
     </footer>
+
 </body>
 
 </html>
