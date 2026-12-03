@@ -43,5 +43,95 @@
         "level": "beginner",
         "description": "Learn Python programming through practical exercises.",
         "url": "https://www.kaggle.com/learn/python"
+    },
+    {
+        "id": 6,
+        "title": "Learn Web Development",
+        "provider": "MDN Web Docs",
+        "category": "programming",
+        "level": "beginner",
+        "description": "Learn the fundamentals of HTML, CSS, JavaScript, and web development.",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+    },
+    {
+        "id": 7,
+        "title": "Python Programming",
+        "provider": "W3Schools",
+        "category": "programming",
+        "level": "beginner",
+        "description": "Learn Python programming through tutorials and practical examples.",
+        "url": "https://www.w3schools.com/python/"
+    },
+    {
+        "id": 8,
+        "title": "GitHub Skills",
+        "provider": "GitHub",
+        "category": "programming",
+        "level": "intermediate",
+        "description": "Develop practical skills in GitHub, repositories, and collaborative development.",
+        "url": "https://skills.github.com/"
+    },
+    {
+        "id": 9,
+        "title": "Introduction to Computer Programming",
+        "provider": "Scratch",
+        "category": "programming",
+        "level": "beginner",
+        "description": "Explore programming concepts through interactive creative projects.",
+        "url": "https://scratch.mit.edu/"
+    },
+    {
+        "id": 10,
+        "title": "Entrepreneurship",
+        "provider": "OpenLearn",
+        "category": "business",
+        "level": "beginner",
+        "description": "Explore business, entrepreneurship, and professional development topics.",
+        "url": "https://www.open.edu/openlearn/money-business"
+    },
+    {
+        "id": 11,
+        "title": "Digital Marketing",
+        "provider": "HubSpot Academy",
+        "category": "business",
+        "level": "intermediate",
+        "description": "Learn digital marketing strategies, content creation, and online business skills.",
+        "url": "https://academy.hubspot.com/"
+    },
+    {
+        "id": 12,
+        "title": "English Learning",
+        "provider": "BBC Learning English",
+        "category": "languages",
+        "level": "beginner",
+        "description": "Improve English vocabulary, grammar, pronunciation, and listening skills.",
+        "url": "https://www.bbc.co.uk/learningenglish"
+    },
+    {
+        "id": 13,
+        "title": "Language Learning",
+        "provider": "Duolingo",
+        "category": "languages",
+        "level": "beginner",
+        "description": "Practice foreign languages through interactive learning activities.",
+        "url": "https://www.duolingo.com/"
+    },
+    {
+        "id": 14,
+        "title": "Introduction to Physics",
+        "provider": "Khan Academy",
+        "category": "science",
+        "level": "beginner",
+        "description": "Study physics concepts, including motion, forces, and energy.",
+        "url": "https://www.khanacademy.org/science/physics"
+    },
+    {
+        "id": 15,
+        "title": "Graphic Design",
+        "provider": "Canva Design School",
+        "category": "design",
+        "level": "beginner",
+        "description": "Explore graphic design principles, visual communication, and creative skills.",
+        "url": "https://www.canva.com/designschool/"
     }
 ]
