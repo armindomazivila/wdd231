@@ -54,9 +54,8 @@ function displayResources(resources) {
             <p><strong>Category:</strong> ${resource.category}</p>
             <p><strong>Level:</strong> ${resource.level}</p>
             <p>${resource.description}</p>
-            <a href="${resource.url}" target="_blank" rel="noopener noreferrer">
-                Explore Resource
-            </a>
+            
+            <button class="view-details" data-id="${resource.id}">View Details</button>
         `;
 
         resourceList.appendChild(card);
@@ -86,3 +85,45 @@ export function filterResources(searchTerm, category, level) {
 
     displayResources(filteredResources);
 }
+
+
+// Open resource details in a modal
+resourceList.addEventListener("click", (event) => {
+
+    const button = event.target.closest(".view-details");
+
+    if (!button) {
+        return;
+    }
+
+    const resourceId = Number(button.dataset.id);
+
+    const selectedResource = allResources.find(
+        (resource) => resource.id === resourceId
+    );
+
+    if (!selectedResource) {
+        return;
+    }
+
+    dialogContent.innerHTML = `
+        <h2>${selectedResource.title}</h2>
+        <p><strong>Provider:</strong> ${selectedResource.provider}</p>
+        <p><strong>Category:</strong> ${selectedResource.category}</p>
+        <p><strong>Level:</strong> ${selectedResource.level}</p>
+        <p>${selectedResource.description}</p>
+
+        <a href="${selectedResource.url}"
+           target="_blank"
+           rel="noopener noreferrer">
+            Visit Learning Resource
+        </a>
+    `;
+
+    resourceDialog.showModal();
+});
+
+// Close modal
+closeDialog.addEventListener("click", () => {
+    resourceDialog.close();
+});
