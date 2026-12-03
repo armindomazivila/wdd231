@@ -15,6 +15,10 @@ function handleFiltering() {
     const category = categoryFilter.value;
     const level = levelFilter.value;
 
+    console.log("Search:", searchTerm);
+    console.log("Category:", category);
+    console.log("Level:", level);
+
     filterResources(searchTerm, category, level);
 }
 
