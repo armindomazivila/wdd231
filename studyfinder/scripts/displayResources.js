@@ -82,5 +82,7 @@ export function filterResources(searchTerm, category, level) {
         return matchesSearch && matchesCategory && matchesLevel;
     });
 
+    console.log("Filtered Resources:", filteredResources);
+
     displayResources(filteredResources);
 }
