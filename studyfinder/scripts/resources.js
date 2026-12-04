@@ -21,3 +21,4 @@ if (searchInput && categoryFilter && levelFilter) {
 
     levelFilter.addEventListener("change", handleFiltering);
 }
+getResources();

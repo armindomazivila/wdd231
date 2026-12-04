@@ -2,13 +2,20 @@ const resourceList = document.querySelector("#resource-list");
 const resourceCount = document.querySelector("#resource-count");
 const noResults = document.querySelector("#no-results");
 const savedContainer = document.querySelector("#saved-resources");
+const featuredList = document.querySelector("#featured-list");
 
 let allResources = [];
 let currentResources = [];
 
-let savedResources = JSON.parse(
-    localStorage.getItem("savedResources")
-) || [];
+let savedResources = [];
+
+try {
+    savedResources = JSON.parse(
+        localStorage.getItem("savedResources")
+    ) || [];
+} catch (error) {
+    console.error("Unable to load saved resources:", error);
+}
 
 export async function getResources() {
     try {
@@ -26,12 +33,21 @@ export async function getResources() {
 
         displaySavedResources();
 
+        displayFeaturedResources();
+
     } catch (error) {
         console.error("Error loading resources:", error);
 
         if (resourceList) {
             resourceList.textContent =
                 "Unable to load resources. Please try again later.";
+        }
+
+        if (featuredList) {
+            featuredList.textContent =
+                "Unable to load featured resources. Please try again later.";
+
+            featuredList.setAttribute("aria-busy", "false");
         }
     }
 }
@@ -65,7 +81,6 @@ function displayResources(resources) {
     resources.forEach((resource) => {
 
         const card = document.createElement("article");
-
         card.classList.add("resource-card");
 
         const title = document.createElement("h3");
@@ -90,9 +105,8 @@ function displayResources(resources) {
         link.rel = "noopener noreferrer";
 
         const saveButton = document.createElement("button");
-
+        saveButton.type = "button";
         saveButton.classList.add("save-resource");
-
         saveButton.dataset.id = resource.id;
 
         saveButton.textContent = savedResources.includes(resource.id)
@@ -115,12 +129,14 @@ function displayResources(resources) {
 
 export function filterResources(searchTerm, category, level) {
 
+    const normalizedSearch = searchTerm.toLowerCase().trim();
+
     currentResources = allResources.filter((resource) => {
 
         const matchesSearch =
-            resource.title.toLowerCase().includes(searchTerm) ||
-            resource.description.toLowerCase().includes(searchTerm) ||
-            resource.provider.toLowerCase().includes(searchTerm);
+            resource.title.toLowerCase().includes(normalizedSearch) ||
+            resource.description.toLowerCase().includes(normalizedSearch) ||
+            resource.provider.toLowerCase().includes(normalizedSearch);
 
         const matchesCategory =
             category === "all" || resource.category === category;
@@ -192,7 +208,6 @@ function displaySavedResources() {
     savedItems.forEach((resource) => {
 
         const card = document.createElement("article");
-
         card.classList.add("saved-card");
 
         const title = document.createElement("h3");
@@ -211,4 +226,57 @@ function displaySavedResources() {
 
         savedContainer.appendChild(card);
     });
+}
+
+export function displayFeaturedResources() {
+
+    if (!featuredList) {
+        return;
+    }
+
+    featuredList.innerHTML = "";
+
+    if (allResources.length === 0) {
+
+        featuredList.textContent =
+            "No featured resources available.";
+
+        featuredList.setAttribute("aria-busy", "false");
+
+        return;
+    }
+
+    const featuredResources = allResources.slice(0, 3);
+
+    featuredResources.forEach((resource) => {
+
+        const card = document.createElement("article");
+        card.classList.add("resource-card");
+
+        const title = document.createElement("h3");
+        title.textContent = resource.title;
+
+        const provider = document.createElement("p");
+        provider.textContent = `Provider: ${resource.provider}`;
+
+        const description = document.createElement("p");
+        description.textContent = resource.description;
+
+        const link = document.createElement("a");
+        link.href = resource.url;
+        link.textContent = "Explore Resource";
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+
+        card.append(
+            title,
+            provider,
+            description,
+            link
+        );
+
+        featuredList.appendChild(card);
+    });
+
+    featuredList.setAttribute("aria-busy", "false");
 }
