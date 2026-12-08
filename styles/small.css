@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
 
-/* CSS VARIABLES */
+
 :root {
     --primary-color: #16324f;
     --secondary-color: #245b78;
@@ -19,7 +19,7 @@
     --radius: 14px;
 }
 
-/* GENERAL STYLES */
+
 * {
     box-sizing: border-box;
 }
@@ -185,7 +185,7 @@ header {
     border-bottom: 3px solid var(--accent-color);
 }
 
-/* MAIN CONTENT */
+
 main {
     width: 100%;
     max-width: 1250px;
@@ -193,7 +193,7 @@ main {
     padding: 0.8rem;
 }
 
-/* HERO SECTION */
+
 .hero {
     display: flex;
     flex-direction: column;
@@ -243,7 +243,7 @@ main {
     line-height: 1.7;
 }
 
-/* HOME SEARCH */
+
 #home-search {
     display: flex;
     flex-direction: column;
@@ -350,7 +350,7 @@ main {
     border-color: var(--secondary-color);
 }
 
-/* FEATURED RESOURCES */
+
 .featured-resources {
     padding: 1rem 0.2rem;
 }
@@ -594,12 +594,11 @@ footer {
     color: var(--accent-color);
 }
 
-/* HIDDEN ELEMENTS */
+
 [hidden] {
     display: none;
 }
 
-/* REDUCED MOTION ACCESSIBILITY */
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
