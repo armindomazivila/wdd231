@@ -7,56 +7,42 @@
     <meta name="description"
         content="Armindo Armando Mazivila's WDD 231 course homepage, showcasing web development coursework, completed courses, and programming projects.">
     <meta name="author" content="Armindo Armando Mazivila">
+    <meta name="theme-color" content="#16324f">
     <title>Course Home | WDD 231 | Armindo Mazivila</title>
-
-
     <link rel="icon" href="images/logo.svg" type="image/svg+xml">
-
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-
     <link rel="stylesheet" href="styles/normalize.css">
     <link rel="stylesheet" href="styles/small.css">
     <link rel="stylesheet" href="styles/larger.css">
-
-
     <script src="scripts/navigation.js" defer></script>
     <script src="scripts/date.js" defer></script>
     <script src="scripts/course.js" defer></script>
 </head>
 
 <body>
-
-
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="site-header">
         <a class="brand" href="index.html" aria-label="Armindo Mazivila - Home">
             <img src="images/logo.svg" width="48" height="48" alt="">
             <span>Armindo Armando Mazivila</span>
         </a>
-
-
         <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"
             aria-controls="primary-nav">
             <span></span>
             <span></span>
             <span></span>
         </button>
-
         <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
             <a class="active" href="index.html" aria-current="page">Home</a>
             <a href="chamber/">Chamber</a>
             <a href="final/">Final</a>
         </nav>
     </header>
-
-
-    <main>
+    <main id="main-content">
         <h1>Home</h1>
         <div class="content-grid">
-
             <section class="panel about-panel">
                 <h2>About Me</h2>
                 <div class="panel-body">
@@ -78,18 +64,15 @@
                     </p>
                 </div>
             </section>
-
             <section class="panel photo-panel">
                 <h2>Student Photo</h2>
                 <div class="photo-container">
                     <img src="images/student.jpg" alt="Portrait of Armindo Armando Mazivila" width="400" height="400"
-                        loading="lazy">
+                        loading="lazy" decoding="async">
                 </div>
             </section>
-
             <section class="panel certificate-panel">
                 <h2>Web and Computer Programming Certificate</h2>
-
                 <div class="filter-controls" role="group" aria-label="Filter courses">
                     <button type="button" data-filter="all" class="selected" aria-pressed="true">
                         All Courses
@@ -101,22 +84,19 @@
                         CSE Courses
                     </button>
                 </div>
-
-
                 <p class="credit-total" aria-live="polite">
                     Credits shown:
                     <strong id="credit-total">0</strong>
                 </p>
-
-                <div id="course-list" class="course-list" aria-live="polite">
+                <div id="course-list" class="course-list" aria-live="polite" aria-relevant="additions text">
                 </div>
+                <noscript>
+                    <p>Please enable JavaScript to view and filter the available courses.</p>
+                </noscript>
             </section>
         </div>
     </main>
-
-
     <footer class="site-footer">
-
         <nav class="social-links" aria-label="Social media links">
             <a href="https://github.com/armindomazivila" target="_blank" rel="noopener noreferrer"
                 aria-label="Visit my GitHub profile">
@@ -133,16 +113,12 @@
                 <span aria-hidden="true">◎</span>
             </a>
         </nav>
-
-
         <p class="copyright">
             &copy; <span id="current-year"></span>
             Armindo Armando Mazivila
             <span class="separator">&bull;</span>
             Mozambique
         </p>
-
-
         <p id="lastModified" class="modified">
             Last modified:
         </p>
