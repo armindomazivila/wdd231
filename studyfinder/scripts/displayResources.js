@@ -17,6 +17,31 @@ try {
     console.error("Unable to load saved resources:", error);
 }
 
+const resourceImages = {
+    programming: "images/resources/programming.webp",
+    business: "images/resources/business.webp",
+    languages: "images/resources/languages.webp",
+    science: "images/resources/science.webp",
+    design: "images/resources/design.webp"
+};
+
+
+function createResourceImage(resource) {
+
+    const image = document.createElement("img");
+
+    image.src = resourceImages[resource.category] || "images/logo.svg";
+
+    image.alt = `${resource.category} learning resources`;
+
+    image.loading = "lazy";
+
+    image.width = 400;
+    image.height = 220;
+
+    return image;
+}
+
 export async function getResources() {
     try {
         const response = await fetch("data/resources.json");
@@ -83,6 +108,8 @@ function displayResources(resources) {
         const card = document.createElement("article");
         card.classList.add("resource-card");
 
+        const image = createResourceImage(resource);
+
         const title = document.createElement("h3");
         title.textContent = resource.title;
 
@@ -114,6 +141,7 @@ function displayResources(resources) {
             : "Save Resource";
 
         card.append(
+            image,
             title,
             provider,
             category,
@@ -210,6 +238,8 @@ function displaySavedResources() {
         const card = document.createElement("article");
         card.classList.add("saved-card");
 
+        const image = createResourceImage(resource);
+
         const title = document.createElement("h3");
         title.textContent = resource.title;
 
@@ -222,7 +252,7 @@ function displaySavedResources() {
         link.target = "_blank";
         link.rel = "noopener noreferrer";
 
-        card.append(title, provider, link);
+        card.append(image, title, provider, link);
 
         savedContainer.appendChild(card);
     });
@@ -253,6 +283,8 @@ export function displayFeaturedResources() {
         const card = document.createElement("article");
         card.classList.add("resource-card");
 
+        const image = createResourceImage(resource);
+
         const title = document.createElement("h3");
         title.textContent = resource.title;
 
@@ -269,6 +301,7 @@ export function displayFeaturedResources() {
         link.rel = "noopener noreferrer";
 
         card.append(
+            image,
             title,
             provider,
             description,
