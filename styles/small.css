@@ -99,6 +99,20 @@ header {
     padding: 0.65rem 1rem;
 }
 
+.site-header {
+    background-color: #166534;
+    color: #ffffff;
+}
+
+.site-header .primary-nav a {
+    color: #ffffff;
+}
+
+.site-header .primary-nav a:hover,
+.site-header .primary-nav a:focus {
+    color: #facc15;
+}
+
 .logo {
     display: flex;
     align-items: center;
