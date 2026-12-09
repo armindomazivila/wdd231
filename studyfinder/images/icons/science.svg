@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs><linearGradient id="bg" x1="52" y1="50" x2="458" y2="466" gradientUnits="userSpaceOnUse"><stop stop-color="#E3F7FF"/><stop offset="1" stop-color="#E8E4FF"/></linearGradient><linearGradient id="flask" x1="180" y1="175" x2="336" y2="369" gradientUnits="userSpaceOnUse"><stop stop-color="#56CFC1"/><stop offset="1" stop-color="#3A9ECA"/></linearGradient></defs>
+  <rect x="34" y="34" width="444" height="444" rx="112" fill="url(#bg)"/><circle cx="113" cy="140" r="13" fill="#F4B942"/><circle cx="396" cy="359" r="17" fill="#F4B942"/><path d="M386 103l7 17 18 7-18 7-7 18-7-18-18-7 18-7 7-17Z" fill="#8A79E8"/>
+  <path d="M220 143h72M236 143v94l-66 107c-12 20 2 46 25 46h122c23 0 37-26 25-46l-66-107v-94" stroke="#314F75" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M196 316h120l26 42c5 8-1 18-11 18H192c-10 0-16-10-11-18l15-25Z" fill="url(#flask)"/><circle cx="239" cy="327" r="8" fill="#fff" opacity=".9"/><circle cx="277" cy="346" r="6" fill="#fff" opacity=".9"/><circle cx="289" cy="319" r="5" fill="#fff" opacity=".9"/>
+  <path d="m158 191 8 18 19 8-19 8-8 19-8-19-19-8 19-8 8-18Z" fill="#8A79E8"/>
+  <text x="256" y="431" text-anchor="middle" fill="#263D5C" font-family="Arial,sans-serif" font-size="31" font-weight="700">SCIENCE</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs><linearGradient id="bg" x1="62" y1="48" x2="456" y2="464" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF0D9"/><stop offset="1" stop-color="#FBE0EB"/></linearGradient><linearGradient id="cover" x1="142" y1="154" x2="368" y2="370" gradientUnits="userSpaceOnUse"><stop stop-color="#F07D69"/><stop offset="1" stop-color="#D95169"/></linearGradient></defs>
+  <rect x="34" y="34" width="444" height="444" rx="112" fill="url(#bg)"/><circle cx="108" cy="136" r="14" fill="#F4B942"/><circle cx="401" cy="373" r="17" fill="#F4B942"/><path d="m385 98 7 17 18 7-18 7-7 18-7-18-18-7 18-7 7-17Z" fill="#64BFA8"/>
+  <path d="M256 184c-43-31-84-28-119-12v174c38-17 79-17 119 11 40-28 81-28 119-11V172c-35-16-76-19-119 12Z" fill="url(#cover)"/>
+  <path d="M256 184v173M153 208c27-8 51-6 74 5M153 243c27-8 51-6 74 5M153 278c27-8 51-6 74 5M359 208c-27-8-51-6-74 5M359 243c-27-8-51-6-74 5M359 278c-27-8-51-6-74 5" stroke="#FFF8EC" stroke-width="10" stroke-linecap="round"/>
+  <path d="M226 156h60" stroke="#AD435B" stroke-width="12" stroke-linecap="round"/><text x="256" y="430" text-anchor="middle" fill="#563847" font-family="Arial,sans-serif" font-size="31" font-weight="700">BOOKS</text>
+</svg>

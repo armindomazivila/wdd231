@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs><linearGradient id="bg" x1="65" y1="51" x2="450" y2="461" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF1D9"/><stop offset="1" stop-color="#FFE1DE"/></linearGradient><linearGradient id="case" x1="127" y1="181" x2="380" y2="361" gradientUnits="userSpaceOnUse"><stop stop-color="#F39B45"/><stop offset="1" stop-color="#E7744D"/></linearGradient></defs>
+  <rect x="34" y="34" width="444" height="444" rx="112" fill="url(#bg)"/><circle cx="106" cy="136" r="14" fill="#E8B83D"/><circle cx="402" cy="384" r="18" fill="#E8B83D"/><path d="M385 95l7 16 17 7-17 7-7 17-7-17-17-7 17-7 7-16Z" fill="#5AB99D"/>
+  <rect x="117" y="191" width="278" height="169" rx="26" fill="url(#case)"/><path d="M194 192v-29c0-13 11-24 24-24h76c13 0 24 11 24 24v29" stroke="#A9573C" stroke-width="17" stroke-linecap="round"/><path d="M117 251h278" stroke="#FFE7C2" stroke-width="14"/><rect x="228" y="234" width="56" height="39" rx="10" fill="#FFF5E5"/><path d="M256 284v25" stroke="#FFF5E5" stroke-width="12" stroke-linecap="round"/>
+  <path d="M163 159v-21M349 159v-21" stroke="#5AB99D" stroke-width="10" stroke-linecap="round"/><circle cx="163" cy="128" r="10" fill="#5AB99D"/><circle cx="349" cy="128" r="10" fill="#5AB99D"/>
+  <text x="256" y="426" text-anchor="middle" fill="#543F36" font-family="Arial,sans-serif" font-size="31" font-weight="700">BUSINESS</text>
+</svg>

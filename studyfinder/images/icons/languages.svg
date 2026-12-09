@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs><linearGradient id="bg" x1="70" y1="58" x2="445" y2="458" gradientUnits="userSpaceOnUse"><stop stop-color="#E8E7FF"/><stop offset="1" stop-color="#D9F3F1"/></linearGradient><linearGradient id="card" x1="129" y1="139" x2="366" y2="373" gradientUnits="userSpaceOnUse"><stop stop-color="#6558E8"/><stop offset="1" stop-color="#4437BD"/></linearGradient></defs>
+  <rect x="34" y="34" width="444" height="444" rx="112" fill="url(#bg)"/>
+  <circle cx="112" cy="133" r="13" fill="#F4B942"/><circle cx="403" cy="372" r="18" fill="#F4B942"/><path d="M372 105l7 17 18 7-18 7-7 18-7-18-18-7 18-7 7-17Z" fill="#69C7BB"/>
+  <rect x="99" y="121" width="314" height="238" rx="34" fill="url(#card)"/>
+  <path d="M256 176c-30 0-54 23-54 52 0 21 12 39 30 47l-7 23 31-16c30 0 54-24 54-54s-24-52-54-52Z" fill="#fff" opacity=".97"/>
+  <path d="M255 193c-12 12-19 25-19 38s7 27 19 39c12-12 20-26 20-39s-8-26-20-38Z" fill="#6558E8"/><path d="M218 232h75M255 194v75" stroke="#6558E8" stroke-width="7" stroke-linecap="round"/>
+  <path d="M143 313h57M311 313h57" stroke="#BDB8FF" stroke-width="11" stroke-linecap="round"/>
+  <text x="256" y="421" text-anchor="middle" fill="#25234D" font-family="Arial,sans-serif" font-size="31" font-weight="700">LANGUAGES</text>
+</svg>
